@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="492" viewBox="0 0 440 492" role="img" aria-labelledby="title description">
+  <title id="title">Mohammad Afzalzadeh, DevOps / DataOps Engineer</title>
+  <desc id="description">A control-plane sketch. WAL flows from a PostgreSQL primary to its standby and an object archive. Archived WAL feeds point-in-time recovery.</desc>
+  <defs>
+    <linearGradient id="paper" x2="100%" y2="100%">
+      <stop stop-color="#f8f6f0"/>
+      <stop offset="1" stop-color="#eae7f1"/>
+    </linearGradient>
+    <linearGradient id="screen" x2="100%" y2="100%">
+      <stop stop-color="#161430"/>
+      <stop offset="1" stop-color="#282247"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M18 0H0V18" fill="none" stroke="#a49ac9" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="438" height="490" rx="22"/></clipPath>
+    <clipPath id="monitor"><rect x="545" y="42" width="371" height="256" rx="14"/></clipPath>
+  </defs>
+
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .stream { animation: transport 3.2s linear infinite; }
+      .archive { animation: transport 3.2s .35s linear infinite; }
+      .replay { animation: transport 3.2s .7s linear infinite; }
+      .indicator { animation: breathe 3.8s ease-in-out infinite alternate; }
+    }
+
+    @keyframes transport { to { stroke-dashoffset: -40; } }
+    @keyframes breathe { from { opacity: .48; } to { opacity: 1; } }
+  </style>
+
+  <rect x="1" y="1" width="438" height="490" rx="22" fill="url(#paper)" stroke="#bcb6ca"/>
+  <g clip-path="url(#frame)" fill="none" stroke="#7865aa" opacity=".19">
+    <path d="M-58 322C109 218 250 402 447 289S743 241 1009 331"/>
+    <path d="M-44 338C113 240 263 417 456 305S754 255 1013 350"/>
+    <path d="M-30 354C127 262 276 432 465 321S765 269 1017 369"/>
+  </g>
+
+  <g fill="#292142">
+    <g font-family="DejaVu Sans Mono, monospace">
+      <text x="34" y="43" font-size="12" font-weight="700" letter-spacing="2.4" fill="#6242a0">PLATFORM ENGINEERING</text>
+      <text x="34" y="201" font-size="9.5" fill="#51456b">KUBERNETES / POSTGRESQL / OBSERVABILITY</text>
+    </g>
+    <g font-family="Georgia, Liberation Serif, serif" font-size="51" font-weight="700">
+      <text x="32" y="96">Mohammad</text>
+      <text x="32" y="147">Afzalzadeh</text>
+    </g>
+    <text x="34" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#52368a">DevOps / DataOps Engineer</text>
+  </g>
+
+  <g transform="translate(-511 169)">
+  <rect x="545" y="42" width="371" height="256" rx="14" fill="url(#screen)" stroke="#484168"/>
+  <g clip-path="url(#monitor)">
+    <path d="M545 84H916V298H545Z" fill="url(#grid)"/>
+    <path d="M545 84H916" stroke="#4a426b"/>
+  </g>
+  <circle cx="570" cy="63" r="4" fill="#8df1ca" class="indicator"/>
+  <g font-family="DejaVu Sans Mono, monospace" fill="#d2c8ef">
+    <text x="583" y="67" font-size="12" font-weight="700" letter-spacing="1.1">POSTGRESQL DATA PATH</text>
+    <text x="893" y="67" font-size="10" text-anchor="end" fill="#bcb0d8">LAB TOPOLOGY</text>
+  </g>
+
+  <g fill="none" stroke-width="1.5" stroke-linecap="round">
+    <path d="M680 139H797" stroke="#526a6e"/>
+    <path d="M625 160V218" stroke="#675982"/>
+    <path d="M680 239H797" stroke="#675982"/>
+    <path d="M680 139H797" stroke="#85ebc5" stroke-width="2.5" stroke-dasharray="4 16" class="stream"/>
+    <path d="M625 160V218" stroke="#cab0ff" stroke-width="2.5" stroke-dasharray="4 16" class="archive"/>
+    <path d="M680 239H797" stroke="#cab0ff" stroke-width="2.5" stroke-dasharray="4 16" class="replay"/>
+    <path d="m790 135 7 4-7 4" stroke="#85ebc5"/>
+    <path d="m621 211 4 7 4-7m161 24 7 4-7 4" stroke="#cab0ff"/>
+  </g>
+
+  <g fill="#23213e">
+    <rect x="570" y="118" width="110" height="42" rx="8" stroke="#5d8a82"/>
+    <rect x="797" y="118" width="95" height="42" rx="8" stroke="#5d8a82"/>
+    <rect x="570" y="218" width="110" height="42" rx="8" stroke="#82729f"/>
+    <rect x="797" y="218" width="95" height="42" rx="8" stroke="#82729f"/>
+  </g>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="11.5" font-weight="700" text-anchor="middle">
+    <text x="625" y="143" fill="#a4f6d8">PRIMARY</text>
+    <text x="845" y="143" fill="#a4f6d8">STANDBY</text>
+    <text x="625" y="243" fill="#ded0fc">WAL ARCHIVE</text>
+    <text x="845" y="243" fill="#ded0fc">PITR</text>
+  </g>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="9.5" fill="#c6bbdf">
+    <text x="738" y="127" text-anchor="middle">STREAMING</text>
+    <text x="638" y="192">ARCHIVE</text>
+    <text x="738" y="227" text-anchor="middle">WAL REPLAY</text>
+  </g>
+  </g>
+</svg>
