@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" role="img" aria-labelledby="title description">
+  <title id="title">Mohammad Afzalzadeh — DevOps / DataOps Engineer</title>
+  <desc id="description">A dark infrastructure panel with a diagram connecting deployment, replication and recovery.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1325"/>
+      <stop offset="1" stop-color="#14213c"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#4de3c0"/>
+      <stop offset="1" stop-color="#8f9cff"/>
+    </linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <path d="M 23 0 H 0 V 23" fill="none" stroke="#6989b7" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="300" rx="22"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="300" rx="22" fill="url(#background)" stroke="#354464"/>
+  <g clip-path="url(#frame)">
+    <path d="M 553 0 H 960 V 302 H 510 Z" fill="url(#grid)"/>
+    <path d="M 0 1 H 960" stroke="url(#edge)" stroke-width="5"/>
+  </g>
+
+  <g font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13">
+    <text x="45" y="55" letter-spacing="2.4" fill="#84efd6">PLATFORM ENGINEERING</text>
+    <path d="M 45 226 H 526" stroke="#354464"/>
+    <text x="45" y="260" fill="#b5c5df">KUBERNETES</text>
+    <circle cx="142" cy="255" r="2" fill="#7f9abd"/>
+    <text x="156" y="260" fill="#b5c5df">POSTGRESQL</text>
+    <circle cx="254" cy="255" r="2" fill="#7f9abd"/>
+    <text x="268" y="260" fill="#b5c5df">OBSERVABILITY</text>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="43" y="123" font-size="41" font-weight="700" fill="#f3f6ff">Mohammad Afzalzadeh</text>
+    <text x="45" y="168" font-size="27" font-weight="600" fill="#a5adff">DevOps / DataOps Engineer</text>
+    <text x="45" y="199" font-size="16" fill="#bfcee6">Deployment, database reliability, and recovery</text>
+  </g>
+
+  <g fill="none" stroke-width="1.5">
+    <path d="M 686 87 H 744 Q 756 87 756 99 V 139 H 785 M 686 215 H 744 Q 756 215 756 203 V 163 H 785" stroke="#75a8e7"/>
+    <path d="M 635 111 V 191 M 833 177 V 221" stroke="#4de3c0" stroke-dasharray="3 5"/>
+    <circle cx="756" cy="151" r="6" fill="#a5adff" stroke="#152240" stroke-width="2"/>
+    <circle cx="833" cy="221" r="4" fill="#4de3c0" stroke="#152240"/>
+  </g>
+  <g fill="#162745" stroke="#54749e">
+    <rect x="584" y="63" width="102" height="48" rx="11"/>
+    <rect x="584" y="191" width="102" height="48" rx="11"/>
+    <rect x="785" y="125" width="96" height="52" rx="11"/>
+  </g>
+  <g font-family="DejaVu Sans Mono, Courier New, monospace" font-size="12" font-weight="700" text-anchor="middle">
+    <text x="635" y="92" fill="#84efd6">DEPLOY</text>
+    <text x="635" y="220" fill="#a5adff">RECOVER</text>
+    <text x="833" y="155" fill="#dbe8ff">REPLICATE</text>
+  </g>
+</svg>
