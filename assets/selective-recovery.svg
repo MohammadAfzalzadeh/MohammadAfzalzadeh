@@ -1,22 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="134" viewBox="0 0 460 134" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="146" viewBox="0 0 460 146" role="img" aria-labelledby="title description">
   <title id="title">Selective Recovery</title>
-  <desc id="description">Point-in-time restore and replay</desc>
+  <desc id="description">The recovery path starts from archived WAL, filters queries, and replays selected statements.</desc>
   <defs>
-    <linearGradient id="paper" x2="100%" y2="40%">
-      <stop stop-color="#faf8f3"/>
-      <stop offset="1" stop-color="#e6def6"/>
+    <linearGradient id="surface" x2="100%" y2="100%">
+      <stop stop-color="#14141f"/>
+      <stop offset="1" stop-color="#282247"/>
     </linearGradient>
-    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r=".8" fill="#583989" fill-opacity=".29"/>
+    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".75" fill="#bba8ff" opacity=".27"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="458" height="132" rx="14" fill="url(#paper)" stroke="#583989" stroke-opacity=".45"/>
-  <rect x="371" y="20" width="69" height="92" fill="url(#dots)"/>
-  <rect x="369" y="35" width="59" height="59" rx="12" fill="#e6def6" stroke="#583989" stroke-opacity=".52"/>
-  <g transform="translate(381 46) scale(.8)" fill="none" stroke="#583989" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M5 19a17 17 0 1 1 3 16M5 8v11h11m6-4v9l6 4"/>
+  <style>.link { fill: none; stroke: #bba8ff; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }</style>
+  <rect x="1" y="1" width="458" height="144" rx="14" fill="url(#surface)" stroke="#4b3e67"/>
+  <rect x="22" y="20" width="28" height="2" rx="1" fill="#bba8ff"/>
+  <rect x="300" y="23" width="146" height="100" rx="10" fill="url(#grid)"/>
+  <text x="22" y="49" font-family="DejaVu Sans Mono, monospace" font-size="10.5" font-weight="700" letter-spacing="1.25" fill="#bba8ff">DATA RECOVERY</text>
+  <text x="21" y="83" font-family="Georgia, Liberation Serif, serif" font-size="27" font-weight="700" fill="#eae8f2">Selective Recovery</text>
+  <text x="22" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#c6bfd7">Point-in-time restore and replay</text>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="8" font-weight="700" text-anchor="middle" fill="#eae8f2">
+    <path d="M335 72h26m26 0h26" class="link"/>
+    <g fill="#282247" stroke="#8b75d7">
+      <circle cx="322" cy="72" r="13"/>
+      <circle cx="374" cy="72" r="13"/>
+      <circle cx="426" cy="72" r="13"/>
+    </g>
+    <path d="M322 65v7l4 2m43-7h10l-4 5v5m48-9 7 4-7 4z" class="link"/>
+    <text x="322" y="102">PITR</text>
+    <text x="374" y="102">FILTER</text>
+    <text x="426" y="102">REPLAY</text>
   </g>
-  <text x="22" y="34" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#583989">DATA RECOVERY</text>
-  <text x="22" y="74" font-family="Georgia, Liberation Serif, serif" font-size="30" font-weight="700" fill="#2b2140">Selective Recovery</text>
-  <text x="23" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#514662">Point-in-time restore and replay</text>
 </svg>

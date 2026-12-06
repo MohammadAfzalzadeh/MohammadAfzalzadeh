@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title description">
-  <title id="title">Mohammad Afzalzadeh, DevOps / DataOps Engineer</title>
-  <desc id="description">A control-plane sketch. WAL flows from a PostgreSQL primary to its standby and an object archive. Archived WAL feeds point-in-time recovery.</desc>
+  <title id="title">Mohammad Afzalzadeh, Platform / Database Reliability Engineer</title>
+  <desc id="description">A control-plane sketch. WAL flows from a PostgreSQL primary to its standby and an object archive. A base backup and archived WAL feed point-in-time recovery.</desc>
   <defs>
     <linearGradient id="paper" x2="100%" y2="100%">
-      <stop stop-color="#f8f6f0"/>
-      <stop offset="1" stop-color="#eae7f1"/>
+      <stop stop-color="#14141f"/>
+      <stop offset="1" stop-color="#231e37"/>
     </linearGradient>
     <linearGradient id="screen" x2="100%" y2="100%">
-      <stop stop-color="#161430"/>
-      <stop offset="1" stop-color="#282247"/>
+      <stop stop-color="#11111b"/>
+      <stop offset="1" stop-color="#201b35"/>
     </linearGradient>
     <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
       <path d="M18 0H0V18" fill="none" stroke="#a49ac9" stroke-opacity=".16"/>
@@ -29,26 +29,26 @@
     @keyframes breathe { from { opacity: .48; } to { opacity: 1; } }
   </style>
 
-  <rect x="1" y="1" width="958" height="338" rx="22" fill="url(#paper)" stroke="#bcb6ca"/>
-  <g clip-path="url(#frame)" fill="none" stroke="#7865aa" opacity=".19">
+  <rect x="1" y="1" width="958" height="338" rx="22" fill="url(#paper)" stroke="#3e3558"/>
+  <g clip-path="url(#frame)" fill="none" stroke="#9681d9" opacity=".19">
     <path d="M-58 322C109 218 250 402 447 289S743 241 1009 331"/>
     <path d="M-44 338C113 240 263 417 456 305S754 255 1013 350"/>
     <path d="M-30 354C127 262 276 432 465 321S765 269 1017 369"/>
   </g>
 
-  <g fill="#292142">
+  <g fill="#eae8f2">
     <g font-family="DejaVu Sans Mono, monospace">
-      <text x="48" y="63" font-size="12" font-weight="700" letter-spacing="2.4" fill="#6242a0">PLATFORM ENGINEERING</text>
-      <text x="48" y="283" font-size="12" fill="#51456b">KUBERNETES / POSTGRESQL / OBSERVABILITY</text>
+      <text x="48" y="63" font-size="12" font-weight="700" letter-spacing="2.4" fill="#bba8ff">KUBERNETES / POSTGRESQL</text>
+      <text x="48" y="281" font-size="13" fill="#bfb8d0">I test how platforms fail and how data recovers.</text>
     </g>
     <g font-family="Georgia, Liberation Serif, serif" font-size="60" font-weight="700">
       <text x="45" y="139">Mohammad</text>
       <text x="45" y="203">Afzalzadeh</text>
     </g>
-    <text x="48" y="244" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#52368a">DevOps / DataOps Engineer</text>
+    <text x="48" y="244" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#bba8ff">Platform / Database Reliability Engineer</text>
   </g>
 
-  <rect x="545" y="42" width="371" height="256" rx="14" fill="url(#screen)" stroke="#484168"/>
+  <rect x="545" y="42" width="371" height="256" rx="14" fill="url(#screen)" stroke="#554672"/>
   <g clip-path="url(#monitor)">
     <path d="M545 84H916V298H545Z" fill="url(#grid)"/>
     <path d="M545 84H916" stroke="#4a426b"/>
@@ -79,12 +79,12 @@
   <g font-family="DejaVu Sans Mono, monospace" font-size="11.5" font-weight="700" text-anchor="middle">
     <text x="625" y="143" fill="#a4f6d8">PRIMARY</text>
     <text x="845" y="143" fill="#a4f6d8">STANDBY</text>
-    <text x="625" y="243" fill="#ded0fc">WAL ARCHIVE</text>
+    <text x="625" y="243" fill="#ded0fc">BACKUP STORE</text>
     <text x="845" y="243" fill="#ded0fc">PITR</text>
   </g>
   <g font-family="DejaVu Sans Mono, monospace" font-size="9.5" fill="#c6bbdf">
     <text x="738" y="127" text-anchor="middle">STREAMING</text>
     <text x="638" y="192">ARCHIVE</text>
-    <text x="738" y="227" text-anchor="middle">WAL REPLAY</text>
+    <text x="738" y="227" text-anchor="middle">BASE BACKUP + WAL</text>
   </g>
 </svg>
